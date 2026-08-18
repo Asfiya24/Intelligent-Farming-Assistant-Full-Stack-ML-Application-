@@ -1,1 +1,1 @@
-# Intelligent-Farming-Assistant-Full-Stack-ML-Application-
+# AI-Driven Farm Intelligence Platform
